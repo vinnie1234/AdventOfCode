@@ -2038,7 +2038,7 @@ public class Day1
         var first3 = q.Take(3).ToList();
 
         var answere = first3[0].Value * first3[1].Value * first3[2].Value;
-        Console.WriteLine($"Part 1: {answere}");
+        Console.WriteLine($"Day 1 - Part 1: {answere}");
     }
 
     private static void Part2(List<int> list)
@@ -2052,6 +2052,6 @@ public class Day1
 
         var answere = first3[0].Value * first3[1].Value * first3[2].Value;
         
-        Console.WriteLine($"Part 2: {answere}");
+        Console.WriteLine($"Day 1 - Part 2: {answere}");
     }
 }

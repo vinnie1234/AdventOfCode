@@ -39,7 +39,7 @@ public class Day2
             lastCharacter = c;
         }
 
-        Console.WriteLine($"Part 1 {steps}");
+        Console.WriteLine($"Day 2 - Part 1 {steps}");
     }
 
     private static void Part2(string puzzleInput)
@@ -74,6 +74,6 @@ public class Day2
             lastCharacter = c;
         }
 
-        Console.WriteLine($"Part 2 {steps}");
+        Console.WriteLine($"Day 2 - Part 2 {steps}");
     }
 }

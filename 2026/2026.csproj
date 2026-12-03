@@ -8,4 +8,10 @@
         <RootNamespace>AdventOfCode</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+      <None Update="Files\Day3\input.txt">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
 </Project>
