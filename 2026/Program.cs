@@ -6,6 +6,7 @@ public class Program
     {
         // Day1.Puzzle();
         // Day2.Puzzle();
-        Day3.Puzzle();
+        // Day3.Puzzle();
+        Day4.Puzzle();
     }
 }
