@@ -99,6 +99,6 @@ public class Day4
             totalInstructions += instructions;
         }
         
-        Console.WriteLine($"Day 4 - Part 1: {totalInstructions}");
+        Console.WriteLine($"Day 4 - Part 2: {totalInstructions}");
     }
 }
